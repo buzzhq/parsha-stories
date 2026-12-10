@@ -1,0 +1,20 @@
+{
+  "slug": "miketz",
+  "title": "Miketz",
+  "hebrew": "מִקֵּץ",
+  "ref": "Genesis 41:1–44:17",
+  "date": "Shabbat 12 December 2026 · 2 Tevet 5787 · Shabbat Chanukah, the eighth day 🕎",
+  "source": "Hebrew text: <a href=\"https://www.sefaria.org/Genesis.41.1-44.17\">Sefaria</a>, “Miqra according to the Masorah” (Dovi / he.wikisource), licensed CC BY-SA.",
+  "sefaria_he": "https://www.sefaria.org/Genesis.41.1-44.17?lang=he",
+  "sefaria_bi": "https://www.sefaria.org/Genesis.41.1-44.17?lang=bi",
+  "excerpt_refs": {
+    "מא:א": "Genesis 41:1",
+    "מא:יד": "Genesis 41:14",
+    "מא:טז": "Genesis 41:16",
+    "מא:מב": "Genesis 41:42",
+    "מב:ח": "Genesis 42:8",
+    "מב:כא": "Genesis 42:21",
+    "מד:יב": "Genesis 44:12",
+    "מד:יז": "Genesis 44:17"
+  }
+}
