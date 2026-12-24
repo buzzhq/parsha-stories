@@ -1,0 +1,19 @@
+{
+  "slug": "vayechi",
+  "title": "Vayechi",
+  "hebrew": "וַיְחִי",
+  "ref": "Genesis 47:28–50:26",
+  "date": "Shabbat 26 December 2026 · 16 Tevet 5787",
+  "source": "Hebrew text: <a href=\"https://www.sefaria.org/Genesis.47.28-50.26\">Sefaria</a>, “Miqra according to the Masorah” (Dovi / he.wikisource), licensed CC BY-SA.",
+  "sefaria_he": "https://www.sefaria.org/Genesis.47.28-50.26?lang=he",
+  "sefaria_bi": "https://www.sefaria.org/Genesis.47.28-50.26?lang=bi",
+  "excerpt_refs": {
+    "מז:כח": "Genesis 47:28",
+    "מח:יד": "Genesis 48:14",
+    "מח:כ": "Genesis 48:20",
+    "מט:א": "Genesis 49:1",
+    "נ:יז": "Genesis 50:17",
+    "נ:כ": "Genesis 50:20",
+    "נ:כו": "Genesis 50:26"
+  }
+}
