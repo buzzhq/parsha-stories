@@ -1,0 +1,18 @@
+{
+  "slug": "shemot",
+  "title": "Shemot",
+  "hebrew": "שְׁמוֹת",
+  "ref": "Exodus 1:1–6:1",
+  "date": "Shabbat 2 January 2027 · 23 Tevet 5787",
+  "source": "Hebrew text: <a href=\"https://www.sefaria.org/Exodus.1.1-6.1\">Sefaria</a>, “Miqra according to the Masorah” (Dovi / he.wikisource), licensed CC BY-SA.",
+  "sefaria_he": "https://www.sefaria.org/Exodus.1.1-6.1?lang=he",
+  "sefaria_bi": "https://www.sefaria.org/Exodus.1.1-6.1?lang=bi",
+  "excerpt_refs": {
+    "א:ח": "Exodus 1:8",
+    "א:יז": "Exodus 1:17",
+    "ב:ג": "Exodus 2:3",
+    "ב:י": "Exodus 2:10",
+    "ג:ב": "Exodus 3:2",
+    "ג:יד": "Exodus 3:14"
+  }
+}
